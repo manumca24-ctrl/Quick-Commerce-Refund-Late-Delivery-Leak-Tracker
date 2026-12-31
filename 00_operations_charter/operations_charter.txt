@@ -1,0 +1,23 @@
+PROJECT TITLE: Quick-Commerce Revenue Leak Recovery System
+TOOLS: Excel | Python | SQL | Power BI
+DATASET: India Quick Commerce Orders 2025–2026 (~195k orders, 58 dark stores, 12 cities)
+
+1. THE BUSINESS PROBLEM
+Quick-commerce companies promise ultra-fast delivery. Whenever an order arrives late,
+items go missing, or an order gets cancelled, the company loses revenue through refunds,
+discounts, and customer churn. This project identifies WHERE revenue is leaking,
+WHY it happens, and HOW MUCH money can be recovered.
+
+2. CORE KPIs WE WILL TRACK
+- Total Orders & Total Order Value (₹)
+- Late Delivery Rate (%)
+- Total Refund / Revenue Loss (₹)
+- Average Delivery Time vs. Promised Time (minutes)
+- Top 5 Highest-Loss Dark Stores
+
+3. TOOL-BY-TOOL WORKFLOW
+- Excel (02_excel_rule_engine): Prototype IF/SUMIF rules on a 15-row sample.
+- Python (03_python_data_auditor): Automated cleaning + Data Health Scorecard.
+- SQL (04_sql_anomaly_lab): Numbered detective queries to find root causes.
+- Power BI (05_powerbi_war_room): Interactive dashboard + What-If savings simulator.
+- Action Plan (06_executive_memo): Practical recommendations & estimated ₹ saved.
