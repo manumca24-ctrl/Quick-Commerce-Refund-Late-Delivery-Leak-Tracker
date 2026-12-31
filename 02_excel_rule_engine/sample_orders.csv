@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Order_Time,City,Store_ID,Promised_Mins,Actual_Mins,Item_Category,Order_Value_INR,Is_Refunded,Refund_Amount_INR,Refund_Reason,,Is_Late
+ORD001,01-10-2026,08:15,Bengaluru,BLR_01,10,9,Dairy,180,No,0,None,,No
+ORD002,01-10-2026,18:45,Bengaluru,BLR_01,10,19,Vegetables,320,Yes,320,Late Delivery,,Yes
+ORD003,01-10-2026,19:10,Mumbai,MUM_02,10,22,Snacks,450,Yes,150,Damaged Item,,Yes
+ORD004,02-10-2026,09:30,Delhi,DEL_01,10,10,Dairy,210,No,0,None,,No
+ORD005,02-10-2026,20:05,Bengaluru,BLR_02,10,16,Beverages,500,Yes,500,Missing Item,,Yes
+ORD006,02-10-2026,21:00,Mumbai,MUM_02,10,24,Dairy,260,Yes,260,Late Delivery,,Yes
+ORD007,03-10-2026,11:20,Delhi,DEL_01,10,11,Snacks,150,No,0,None,,Yes
+ORD008,03-10-2026,18:30,Bengaluru,BLR_01,10,18,Dairy,340,Yes,120,Damaged Item,,Yes
+ORD009,03-10-2026,19:50,Mumbai,MUM_01,10,9,Vegetables,290,No,0,None,,No
+ORD010,04-10-2026,08:00,Bengaluru,BLR_02,10,12,Dairy,190,No,0,None,,Yes
+ORD011,04-10-2026,19:20,Mumbai,MUM_02,10,25,Beverages,600,Yes,600,Late Delivery,,Yes
+ORD012,04-10-2026,20:15,Delhi,DEL_02,10,15,Snacks,280,Yes,280,Wrong Item,,Yes
+ORD013,05-10-2026,13:10,Bengaluru,BLR_01,10,10,Vegetables,220,No,0,None,,No
+ORD014,05-10-2026,18:55,Mumbai,MUM_02,10,21,Dairy,310,Yes,310,Late Delivery,,Yes
+ORD015,05-10-2026,21:30,Delhi,DEL_01,10,11,Beverages,400,No,0,None,,Yes
